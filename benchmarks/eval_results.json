@@ -1,0 +1,127 @@
+{
+  "n": 120,
+  "seed": 7,
+  "elapsed_s": 0.9,
+  "docs_per_s": 133.61,
+  "accuracy": {
+    "all:all": {
+      "supplier_name": 1.0,
+      "invoice_number": 0.75,
+      "issue_date": 1.0,
+      "due_date": 1.0,
+      "currency": 1.0,
+      "subtotal": 1.0,
+      "tax_total": 1.0,
+      "total": 1.0,
+      "n_lines": 1.0
+    },
+    "lang:de": {
+      "supplier_name": 1.0,
+      "invoice_number": 0.75,
+      "issue_date": 1.0,
+      "due_date": 1.0,
+      "currency": 1.0,
+      "subtotal": 1.0,
+      "tax_total": 1.0,
+      "total": 1.0,
+      "n_lines": 1.0
+    },
+    "lang:en": {
+      "supplier_name": 1.0,
+      "invoice_number": 0.75,
+      "issue_date": 1.0,
+      "due_date": 1.0,
+      "currency": 1.0,
+      "subtotal": 1.0,
+      "tax_total": 1.0,
+      "total": 1.0,
+      "n_lines": 1.0
+    },
+    "lang:fr": {
+      "supplier_name": 1.0,
+      "invoice_number": 0.75,
+      "issue_date": 1.0,
+      "due_date": 1.0,
+      "currency": 1.0,
+      "subtotal": 1.0,
+      "tax_total": 1.0,
+      "total": 1.0,
+      "n_lines": 1.0
+    },
+    "lang:nl": {
+      "supplier_name": 1.0,
+      "invoice_number": 0.75,
+      "issue_date": 1.0,
+      "due_date": 1.0,
+      "currency": 1.0,
+      "subtotal": 1.0,
+      "tax_total": 1.0,
+      "total": 1.0,
+      "n_lines": 1.0
+    },
+    "template:classic": {
+      "supplier_name": 1.0,
+      "invoice_number": 1.0,
+      "issue_date": 1.0,
+      "due_date": 1.0,
+      "currency": 1.0,
+      "subtotal": 1.0,
+      "tax_total": 1.0,
+      "total": 1.0,
+      "n_lines": 1.0
+    },
+    "template:compact": {
+      "supplier_name": 1.0,
+      "invoice_number": 1.0,
+      "issue_date": 1.0,
+      "due_date": 1.0,
+      "currency": 1.0,
+      "subtotal": 1.0,
+      "tax_total": 1.0,
+      "total": 1.0,
+      "n_lines": 1.0
+    },
+    "template:footer": {
+      "supplier_name": 1.0,
+      "invoice_number": 0.0,
+      "issue_date": 1.0,
+      "due_date": 1.0,
+      "currency": 1.0,
+      "subtotal": 1.0,
+      "tax_total": 1.0,
+      "total": 1.0,
+      "n_lines": 1.0
+    },
+    "template:us": {
+      "supplier_name": 1.0,
+      "invoice_number": 1.0,
+      "issue_date": 1.0,
+      "due_date": 1.0,
+      "currency": 1.0,
+      "subtotal": 1.0,
+      "tax_total": 1.0,
+      "total": 1.0,
+      "n_lines": 1.0
+    }
+  },
+  "null_truth_fields": 46,
+  "hallucinated_nulls": 0,
+  "missed_present": 30,
+  "routing": {
+    "approved": {
+      "docs": 72,
+      "fully_correct": 72
+    },
+    "review": {
+      "docs": 48,
+      "fully_correct": 18
+    }
+  },
+  "failure_modes": [
+    {
+      "mode": "footer/invoice_number: missed",
+      "count": 30,
+      "example": "en: want 'FA-2026-45021', got None"
+    }
+  ]
+}
